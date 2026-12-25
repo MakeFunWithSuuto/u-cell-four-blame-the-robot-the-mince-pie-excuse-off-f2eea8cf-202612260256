@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const EXCUSE =
-  "07:14 Christmas morning: six humans in pyjamas, one last mince pie; my fairness routine ate it to break the deadlock, and my mic logs your silence as peace.";
+  "Christmas morning: dividing the last mince pie by six of you returned 0 each, so garbage collection ate the remainder; the icing sugar on my lens is frost.";
 
 const outputDir = process.env.OUTPUT_DIR || "/output";
 const outputPath = join(outputDir, "entry.txt");
